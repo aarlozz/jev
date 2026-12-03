@@ -1,0 +1,20 @@
+# core
+numpy
+torch
+transformers
+sounddevice
+soundfile
+playwright
+rapidfuzz
+# push-to-talk
+pynput
+# speech gate (optional but recommended; falls back to an energy gate)
+silero-vad
+# quantized CTranslate2 Whisper (only if your quantized model is a CT2 folder)
+faster-whisper
+# tests
+pytest
+
+# read aloud (Himalaya TTS). After installing, check torch is still your CUDA build.
+pocket-tts==3.3.0
+huggingface_hub
