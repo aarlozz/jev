@@ -1,0 +1,26 @@
+text,intent
+तल जाउ,scroll_down
+अलि तल सार,scroll_down
+माथि जाउ,scroll_up
+पछाडि जाउ,go_back
+अगाडि जाउ,go_forward
+नेपाल समाचार सर्च गर,search
+काठमाडौं मौसम खोज,search
+३ नम्बर खोल,click_number
+पाँच नम्बर क्लिक गर,click_number
+लगइन मा क्लिक गर,click
+पेज रिफ्रेस गर,refresh
+माथिसम्म जाउ,scroll_top
+तलसम्म जाउ,scroll_bottom
+नयाँ ट्याब खोल,new_tab
+ट्याब बन्द गर,close_tab
+भिडियो रोक,play_pause
+इन्टर थिच,press_enter
+लेख्न सुरु गर,dictate_on
+लेख्न बन्द गर,dictate_off
+कान्तिपुर साइट खोल,open_site
+आज मौसम राम्रो छ,none
+म खाना खाँदै छु,none
+ठीक छ,none
+अनि के छ खबर,none
+हजुर के भन्नु भयो,none
