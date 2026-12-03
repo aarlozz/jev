@@ -1,0 +1,63 @@
+# --- Python environments and caches
+myenv/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pip_tmp/
+pip_tmp/
+
+# --- Secrets (never commit tokens)
+.env
+*.env
+hf_token*
+token.txt
+
+# --- Your personal settings (keep settings.example.json instead)
+settings.json
+
+# --- Browser profile: contains your cookies and logins
+jev_profile/
+
+# --- Voice data: your recordings and the cloned-voice sample
+voices/
+audio_logs/
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
+
+# --- Logs and usage data (they contain what you said and your browsing)
+logs.jsonl
+agent.log
+agent.log.*
+*.log
+
+# --- Trained and downloaded models (large; download or retrain instead)
+jev_lite.pt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.gguf
+whisper-ct2/
+models/
+hf_cache/
+.cache/
+
+# --- Playwright and editor files
+pw-browsers/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Build output
+build/
+dist/
+*.egg-info/
+*.zip
